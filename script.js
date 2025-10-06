@@ -16,7 +16,7 @@ searchBtn.addEventListener("click", function () {
     return;
   } else {
     fetch(
-      `http://www.omdbapi.com/?apikey=332c3589&s=${encodeURIComponent(
+      `https://www.omdbapi.com/?apikey=332c3589&s=${encodeURIComponent(
         searchQuery
       )}`
     )
@@ -30,7 +30,7 @@ searchBtn.addEventListener("click", function () {
 
         // now we loop over imdb Arr and get all movie objects
         imdb.forEach(function (id) {
-          fetch(`http://www.omdbapi.com/?apikey=332c3589&i=${id}`)
+          fetch(`https://www.omdbapi.com/?apikey=332c3589&i=${id}`)
             .then((res) => res.json())
             .then((data) => {
               console.log(data);
