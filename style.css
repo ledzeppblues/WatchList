@@ -149,6 +149,7 @@ section {
   font-size: 0.75rem;
   display: flex;
   align-items: center;
+  gap: 0.3125em;
 }
 
 .watchlist {
