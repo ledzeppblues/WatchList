@@ -1,40 +1,122 @@
-{
-  "Title": "Blade Runner",
-  "Year": "1982",
-  "Rated": "R",
-  "Released": "25 Jun 1982",
-  "Runtime": "117 min",
-  "Genre": "Action, Drama, Sci-Fi",
-  "Director": "Ridley Scott",
-  "Writer": "Hampton Fancher, David Webb Peoples, Philip K. Dick",
-  "Actors": "Harrison Ford, Rutger Hauer, Sean Young",
-  "Plot": "A blade runner must pursue and terminate four replicants who stole a ship in space and have returned to Earth to find their creator.",
-  "Language": "English, German, Cantonese, Japanese, Hungarian, Arabic, Korean",
-  "Country": "United States, United Kingdom",
-  "Awards": "Nominated for 2 Oscars. 13 wins & 22 nominations total",
-  "Poster": "https://m.media-amazon.com/images/M/MV5BOWQ4YTBmNTQtMDYxMC00NGFjLTkwOGQtNzdhNmY1Nzc1MzUxXkEyXkFqcGc@._V1_SX300.jpg",
-  "Ratings": [
-    {
-      "Source": "Internet Movie Database",
-      "Value": "8.1/10"
-    },
-    {
-      "Source": "Rotten Tomatoes",
-      "Value": "89%"
-    },
-    {
-      "Source": "Metacritic",
-      "Value": "84/100"
-    }
-  ],
-  "Metascore": "84",
-  "imdbRating": "8.1",
-  "imdbVotes": "862,131",
-  "imdbID": "tt0083658",
-  "Type": "movie",
-  "DVD": "N/A",
-  "BoxOffice": "$32,914,489",
-  "Production": "N/A",
-  "Website": "N/A",
-  "Response": "True"
-}
+[
+  {
+    "Title": "John Wick: Chapter 2",
+    "Year": "2017",
+    "Rated": "R",
+    "Released": "10 Feb 2017",
+    "Runtime": "122 min",
+    "Genre": "Action, Crime, Thriller",
+    "Director": "Chad Stahelski",
+    "Writer": "Derek Kolstad",
+    "Actors": "Keanu Reeves, Riccardo Scamarcio, Ian McShane",
+    "Plot": "After returning to the criminal underworld to repay a debt, John Wick discovers that a large bounty has been put on his life.",
+    "Language": "English, Italian, Russian, American Sign , Hebrew",
+    "Country": "United States, Italy, Hong Kong, Canada",
+    "Awards": "4 wins & 10 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjE2NDkxNTY2M15BMl5BanBnXkFtZTgwMDc2NzE0MTI@._V1_SX300.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "7.4/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "89%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "75/100"
+      }
+    ],
+    "Metascore": "75",
+    "imdbRating": "7.4",
+    "imdbVotes": "551,916",
+    "imdbID": "tt4425200",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$92,029,184",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  {
+    "Title": "John Wick",
+    "Year": "2014",
+    "Rated": "R",
+    "Released": "24 Oct 2014",
+    "Runtime": "101 min",
+    "Genre": "Action, Crime, Thriller",
+    "Director": "Chad Stahelski",
+    "Writer": "Derek Kolstad",
+    "Actors": "Keanu Reeves, Michael Nyqvist, Alfie Allen",
+    "Plot": "John Wick is a former hitman grieving the loss of his true love. When his home is broken into, robbed, and his dog killed, he is forced to return to action to exact revenge.",
+    "Language": "English, Russian, Hungarian",
+    "Country": "United States",
+    "Awards": "5 wins & 10 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_SX300.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "7.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "86%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "68/100"
+      }
+    ],
+    "Metascore": "68",
+    "imdbRating": "7.5",
+    "imdbVotes": "798,813",
+    "imdbID": "tt2911666",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$43,037,835",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  {
+    "Title": "The Batman",
+    "Year": "2022",
+    "Rated": "PG-13",
+    "Released": "04 Mar 2022",
+    "Runtime": "176 min",
+    "Genre": "Action, Crime, Drama",
+    "Director": "Matt Reeves",
+    "Writer": "Matt Reeves, Peter Craig, Bob Kane",
+    "Actors": "Robert Pattinson, Zoë Kravitz, Jeffrey Wright",
+    "Plot": "When a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city's hidden corruption and question his family's involvement.",
+    "Language": "English, Spanish, Latin, Italian",
+    "Country": "United States",
+    "Awards": "Nominated for 3 Oscars. 39 wins & 175 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "7.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "85%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "72/100"
+      }
+    ],
+    "Metascore": "72",
+    "imdbRating": "7.8",
+    "imdbVotes": "895,950",
+    "imdbID": "tt1877830",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$369,345,583",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  }
+]

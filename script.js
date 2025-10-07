@@ -1,4 +1,5 @@
 "use strict";
+import { watchLaterArr } from "./storage.js";
 
 const searchBox = document.getElementById("search-box");
 const searchBtn = document.getElementById("btn");
@@ -6,7 +7,6 @@ const sectionContainer = document.getElementById("section");
 
 searchBtn.addEventListener("click", function () {
   const searchQuery = searchBox.value;
-
   let imdb = [];
   let finalMovieList = [];
   let html = "";
@@ -33,7 +33,7 @@ searchBtn.addEventListener("click", function () {
           fetch(`https://www.omdbapi.com/?apikey=332c3589&i=${id}`)
             .then((res) => res.json())
             .then((data) => {
-              console.log(data);
+              // console.log(data);
               finalMovieList.push(data);
 
               //  now if aboth movie arr have same lenght data then we build string
@@ -55,7 +55,7 @@ searchBtn.addEventListener("click", function () {
               <p class="time">${movie.Runtime}</p>
               <p>${movie.Genre}</p>
               <div class="watchlist">
-                <button class="add-btn">+</button>
+                <button class="add-btn" data-id="${movie.imdbID}">+</button>
                 <p>Watchlist</p>
               </div>
             </div>
@@ -76,3 +76,17 @@ searchBtn.addEventListener("click", function () {
       });
   }
 });
+
+document.addEventListener("click", function (e) {
+  if (e.target.dataset.id) {
+    if (!watchLaterArr.includes(e.target.dataset.id)) {
+      watchLaterArr.push(e.target.dataset.id);
+      // we save to local storage
+      localStorage.setItem("movieID", JSON.stringify(watchLaterArr));
+    } else {
+      return;
+    }
+  }
+});
+
+console.log(localStorage);

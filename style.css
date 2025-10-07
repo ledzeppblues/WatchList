@@ -1,10 +1,10 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  box-sizing: border-box;
   font-family: "Inter", sans-serif;
   background-color: #121212;
   color: #fff;
@@ -25,20 +25,20 @@ a:active {
   text-decoration: none;
 }
 
+/* Header Image Container */
 .image-container {
   max-width: 100%;
   height: 13.125em;
   background-image: url("./image36.png");
   background-color: rgba(0, 0, 0, 0.9);
-  /* aspect-ratio: 550 / 210; */
   background-position: center;
-  /* background-repeat: no-repeat; */
-  color: #fff;
   display: flex;
   align-items: center;
   justify-content: space-around;
+  color: #fff;
 }
 
+/* Search */
 .search-container {
   display: flex;
   justify-content: center;
@@ -67,15 +67,14 @@ a:active {
   border: none;
   color: #a5a5a5;
   padding-left: 0.5em;
-  padding-top: 0.5em;
-  padding-bottom: 0.5em;
 }
 
 input:focus {
   outline: none;
-  box-shadow: none;
+  box-shadow: 0 0 5px #ffcc00;
 }
 
+/* Search Button */
 .btn {
   width: 7.5em;
   height: 100%;
@@ -84,22 +83,28 @@ input:focus {
   border-top-right-radius: 6px;
   border-bottom-right-radius: 6px;
   color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
 }
 
+.btn:hover {
+  background-color: #ffcc00;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Placeholder Image */
 .placeholder-img {
   display: flex;
   justify-content: center;
   align-items: center;
-  /* height: 100vh; */
   height: calc(100vh - 228px);
-  /* border: 1px solid white; */
 }
 
 /* Movies list */
 section {
   width: 80%;
   margin: 0.625em auto 0 auto;
-  /* border: 1px solid white; */
 }
 
 .movies-list-container {
@@ -108,7 +113,6 @@ section {
   margin-top: 1.5625em;
   display: flex;
   gap: 1.2em;
-  /* justify-content: space-between; */
 }
 
 .movie-poster {
@@ -159,15 +163,23 @@ section {
   margin-left: auto;
 }
 
+/* Add / Remove Buttons */
 .add-btn {
-  background-color: transparent;
-  border: 1px solid #fff;
+  background-color: #4b4b4b;
+  border: none;
   border-radius: 50%;
   color: #fff;
   font-size: 1em;
   width: 1.5em;
   height: 1.5em;
   cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: #ffcc00;
+  color: #000;
+  transform: scale(1.2);
 }
 
 .description {
